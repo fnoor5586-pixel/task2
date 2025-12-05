@@ -1,0 +1,69 @@
+#hero-main{
+    background-color: lightgreen;
+    padding-inline: 30px;
+    padding-block: 40px;
+    text-align: center;
+    font-family: sans-serif;
+}
+button{
+    border: none;
+    border-radius:100px;
+    padding: 12px;
+    width: 170px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-left: 50px;
+}
+#hero-btn{
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+#hero-para{
+    width: 750px;
+    margin-left: 250px;
+    font-family: sans-serif;
+}
+.img-sub{
+    margin-left: 50px;
+    border-radius: 15px;
+}
+#hero-h1{
+    margin: auto;
+    margin-left: 695px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 36px;
+}
+#hero-sub{
+    margin: auto;
+    margin-left: 695px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+    
+}
+#hero-btn1{
+    border: 2px solid green;
+    background-color: black;
+    color: white;
+    border-radius: 100px;
+    margin-left: 540px;
+    width: 150px;
+
+}
+.hero-img{
+    margin: auto;
+    margin-right: 400px;
+    margin-left: auto;
+    border-radius: 20px;
+    margin-bottom: px;
+}
+#hero-id{
+    background-color: black;
+    color: white;
+    width: 800px;
+    height: 380px;
+    margin-top: 70%;
+    border-radius: 15px;
+}
